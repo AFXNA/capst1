@@ -18,6 +18,8 @@ VITE_PROJECT_LINK = your_link
 ```
 npm install
 npm run dev
+
+Note: Peer Dependency issue might occur: Run npm install --force that case. 
 ```
 
 ## Build
