@@ -6,6 +6,13 @@ This is a Capstone 1 project repository.
 
 A React + Vite app for tracking IT equipment inventory (add/edit/delete items, search, status stats). Equipment data is stored in PostgreSQL. Only admin users have the privilige to change what is in the inventory (add/edit/delete items, search, status). Non-admin users are only granted to search equipments and see the current status of the available equipments. 
 
+# What do you need to run the project
+To run the project, you need a sample database(Supabase preferred) to experience the full demo. 
+.env file contains the following:
+
+VITE_PUBSLISHABLE_KEY = your_key
+VITE_PROJECT_LINK = your_link
+
 ## Development
 
 ```
